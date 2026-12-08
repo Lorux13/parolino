@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/illustrations.tsx","./src/components/listenandbuildstage.tsx","./src/components/parentsettingsmodal.tsx","./src/components/worldselector.tsx","./src/data/curriculum.ts","./src/services/audioengine.ts"],"version":"5.9.3"}

@@ -1,0 +1,5 @@
+node_modules/
+dist/
+Parolino.html
+.DS_Store
+*.log
